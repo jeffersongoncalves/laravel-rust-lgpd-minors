@@ -1,0 +1,18 @@
+[package]
+name = "laravel-rust-lgpd-minors"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Children and adolescents online (ECA Digital, Lei 15.211/2025) for Laravel for Rust: age assurance by band, guardian links, protective defaults, suspensions with appeal, adult-only and suspended-account middleware"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-lgpd-minors"
+keywords = ["laravel", "lgpd", "eca-digital", "age-verification", "minors"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
