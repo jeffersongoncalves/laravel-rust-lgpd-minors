@@ -2,6 +2,10 @@
 
 # Laravel Rust LGPD Minors
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-minors?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-minors/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-minors/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-minors/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-lgpd-minors?style=flat-square)](LICENSE.md)
+
 Children and adolescents online (ECA Digital, Lei 15.211/2025, and Decreto 12.880/2026) for [Laravel for Rust](https://laravel.com/rust):
 
 - **Age bands, not birth dates** (art. 25, § 1): `child` (under 12), `young_adolescent` (12 to 16), `adolescent` (17), `adult`, `unknown`.
