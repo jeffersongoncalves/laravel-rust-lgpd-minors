@@ -25,8 +25,8 @@ Rust port of [jeffersongoncalves/laravel-lgpd-minors](https://github.com/jeffers
 
 ```toml
 [dependencies]
-laravel-rust-lgpd-minors = "0.1"
-laravel-rust-privacy = "0.2"
+jeffersongoncalves-laravel-rust-lgpd-minors = "0.1"
+jeffersongoncalves-laravel-rust-privacy = "0.2"
 ```
 
 ```rust
